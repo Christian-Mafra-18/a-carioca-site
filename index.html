@@ -5,20 +5,32 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>A Carioca - Marketplace de Moda e Estilo</title>
     <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
     <!-- HEADER -->
     <header>
         <div class="logo">
-            <!-- <img src="assets/logotipo.png" alt="Logo A Carioca"> -->
-            <h1>A Carioca</h1>
-
+            <!-- <img src="assets/logotipo-400-160.png" alt="Logo A Carioca" width="400" height="160"> -->
+            <div>
+                <h1>
+                    <span class="logo-a">A</span>
+                    <span class="logo-carioca">Carioca</span>
+                </h1>
+                <span class="tagline">
+                    Marketplace
+                </span>
+            </div>
         </div>
         
         <nav class="nav-menu">
             <ul>
                 <li><a href="#home">Início</a></li>
-                <li><a href="#colecoes">Coleções</a></li>
+                <li><a href="#plans">Planos</a></li>
                 <li><a href="#sobre">Sobre</a></li>
                 <li><a href="#contato">Contato</a></li>
             </ul>
@@ -42,30 +54,96 @@
         </div>
     </section>
 
+    <!-- SEJA UM VENDEDOR -->
+    <section class="vendor-section">
+
+        <div class="vendor-container">
+
+            <div class="vendor-image">
+
+                <img src="assets/plano_comerciante.png" alt="Vendedora">
+
+                <div class="vendor-card">
+
+                    <div class="vendor-card-icon">
+                        📋
+                    </div>
+
+                    <div class="vendor-card-content">
+                        <h4>Venda mais</h4>
+                        <p>Na A Carioca, você tem ferramentas para crescer.</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="vendor-content">
+
+                <span class="vendor-subtitle">
+                    PARA VENDEDORES
+                </span>
+
+                <h2 class="vendor-title">
+                    Seu negócio, mais
+                    <br>
+                    <span>visível e lucrativo.</span>
+                </h2>
+
+                <ul class="vendor-list">
+
+                    <li>
+                        Crie sua loja virtual gratuitamente
+                    </li>
+
+                    <li>
+                        Divulgue seus produtos para milhares de pessoas
+                    </li>
+
+                    <li>
+                        Gerencie pedidos, estoque e fluxo com facilidade
+                    </li>
+
+                    <li>
+                        Planos acessíveis sem comissão nas vendas
+                    </li>
+
+                </ul>
+
+                <a href="#" class="vendor-btn">
+                    Quero vender na A Carioca
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
     <!-- FEATURED PRODUCTS SECTION -->
-    <section class="featured" id="colecoes">
+    <section class="featured" id="plans">
         <div class="section-header">
-            <h2>Coleções em Destaque</h2>
+            <h2>Planos em Destaque</h2>
             <p>Seleção especial de produtos que definem o estilo carioca</p>
         </div>
 
         <div class="products-grid">
             <!-- Produto 1 -->
             <div class="product-card">
-                <div class="product-image img-1"></div>
+                <div class="product-image img-1"><img src="assets/plano_vitrine.png" alt="Plano Vitrine"  width="100%"></div>
                 <div class="product-info">
-                    <h3>Coleção Verão</h3>
+                    <h3>Plano Vitrine</h3>
                     <p>Vestidos, biquínis e saídas de praia</p>
-                    <span class="price">A partir de R$ 89,90</span>
+                    <span class="price">A partir de R$ 9,90</span>
                     <button class="btn-secondary">Ver Mais</button>
                 </div>
             </div>
 
             <!-- Produto 2 -->
             <div class="product-card">
-                <div class="product-image img-2"></div>
+                <div class="product-image img-2"><img src="assets/plano_comerciante.png" alt="Plano Comerciante"  width="100%"></div>
                 <div class="product-info">
-                    <h3>Acessórios Premium</h3>
+                    <h3>Plano Comerciante</h3>
                     <p>Bolsas, óculos e joias exclusivas</p>
                     <span class="price">A partir de R$ 129,90</span>
                     <button class="btn-secondary">Ver Mais</button>
@@ -74,25 +152,15 @@
 
             <!-- Produto 3 -->
             <div class="product-card">
-                <div class="product-image img-3"></div>
+                <div class="product-image img-3"><img src="assets/plano_profissional.png" alt="Plano Profissional"  width="100%"></div>
                 <div class="product-info">
-                    <h3>Casual Chic</h3>
+                    <h3>Plano Profissional</h3>
                     <p>Roupas confortáveis para o dia a dia</p>
                     <span class="price">A partir de R$ 79,90</span>
                     <button class="btn-secondary">Ver Mais</button>
                 </div>
             </div>
 
-            <!-- Produto 4 -->
-            <div class="product-card">
-                <div class="product-image img-4"></div>
-                <div class="product-info">
-                    <h3>Lifestyle & Bem-estar</h3>
-                    <p>Produtos para seu bem-estar diário</p>
-                    <span class="price">A partir de R$ 49,90</span>
-                    <button class="btn-secondary">Ver Mais</button>
-                </div>
-            </div>
         </div>
     </section>
 
@@ -122,7 +190,7 @@
                 </div>
             </div>
             <div class="about-image">
-                <div class="image-placeholder about-img"></div>
+                <div class="image-placeholder about-img"><img src="assets/imgaem-1-cortada.png" alt="Sobre Nós"></div>
             </div>
         </div>
     </section>
@@ -164,8 +232,7 @@
             <h2>Pronto para Descobrir Seu Estilo?</h2>
             <p>Baixe o aplicativo A Carioca e tenha acesso exclusivo a ofertas, novidades e muito mais</p>
             <div class="cta-buttons">
-                <button class="btn-primary">Baixar App iOS</button>
-                <button class="btn-primary btn-secondary">Baixar App Android</button>
+                <button class="btn-primary btn-secondary">Baixar na Play Store</button>
             </div>
         </div>
     </section>
